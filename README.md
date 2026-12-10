@@ -1,4 +1,4 @@
-<h1>Hi, I'm William, an <a href="https://linkedin.com/in/Wferrigan">IT Professional</a>☺</h1>
+<h1>Hi, I'm William, an <a href="https://linkedin.com/in/william-f-b62b64445">IT Professional</a>☺</h1>
 
 <h2>👨‍💻 Information Technology Projects:</h2>
 
@@ -18,4 +18,4 @@
 
 [twitter]: https://twitter.com/Josh
 [instagram]: https://www.instagram.com/Josh
-[linkedin]: https://linkedin.com/in/Wferrigan
+[linkedin]: https://linkedin.com/in/william-f-b62b64445
