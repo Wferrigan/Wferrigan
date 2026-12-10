@@ -2,7 +2,7 @@
 
 <h2>👨‍💻 Information Technology Projects:</h2>
 
-- <b>osTicket (Help Desk Ticketing System)</b>
+- <b>Users and permissions (Active Directory)</b>
   - [osTicket: Prerequisites and Installation](https://github.com/Wferrigan/osticket-prereqs)
   - [osTicket: Post-Installation Configuration](https://github.com/Wferrigan/post-install-config)
   - [osTicket: Ticket Lifecycle Examples](https://github.com/Wferrigan/ticket-lifecycle)
