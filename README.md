@@ -3,8 +3,8 @@
 <h2>👨‍💻 Information Technology Projects:</h2>
 
 - <b>Users and permissions (Microsoft Azure)</b>
-  - [Active Directory: Creating Users](https://github.com/Wferrigan/osticket-prereqs)
-  - [Active Directory: Managing Accounts](https://github.com/Wferrigan/post-install-config)
+  - [Active Directory: Creating Users](https://github.com/Wferrigan/create-users)
+  - [Active Directory: Managing Accounts](https://github.com/Wferrigan/manage-users)
   - [osTicket: Ticket Lifecycle Examples](https://github.com/Wferrigan/ticket-lifecycle)
 - <b>Microsoft Azure</b>
   - [Configuring On-premises Active Directory within Azure VMs](https://github.com/Wferrigan/configure-ad)
