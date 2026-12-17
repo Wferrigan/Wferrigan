@@ -5,7 +5,7 @@
 - <b>Microsoft Azure</b>
   - [Active Directory: Managing Accounts](https://github.com/Wferrigan/manage-users)
 - <b>Network File Sharing and Permissions </b>
-  - [Permissions for Files within the Network](https://github.com/Wferrigan/configure-ad)
+  - [Permissions for Files within the Network](https://github.com/Wferrigan/file-permissions)
   - [Network Security Groups (NSGs) and Inspecting Network Protocols](https://github.com/Wferrigan/azure-network-protocols)
 
 <h2>🤳Connect with me:</h2>
