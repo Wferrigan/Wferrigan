@@ -1,4 +1,4 @@
-<h1>Hi, I'm William, an <a href="https://linkedin.com/in/william-f-b62b64445">The IT Guy</a>☺</h1>
+<h1>Hi, I'm William, the <a href="https://linkedin.com/in/william-f-b62b64445">IT Guy</a>☺</h1>
 
 <h2>👨‍💻 Information Technology Projects:</h2>
 
