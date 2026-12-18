@@ -6,13 +6,13 @@
   - [Active Directory: Managing Accounts](https://github.com/Wferrigan/manage-users)
 - <b>Network File Sharing and Permissions </b>
   - [Permissions for Files within the Network](https://github.com/Wferrigan/file-permissions)
-  - [Network Security Groups (NSGs) and Inspecting Network Protocols](https://github.com/Wferrigan/azure-network-protocols)
+  
 
 <h2>🤳Connect with me:</h2>
 
-[<img align="left" alt="Josh | Twitter" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/twitter.svg" />][twitter]
+
 [<img align="left" alt="Josh | LinkedIn" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />][linkedin]
-[<img align="left" alt="Josh | Instagram" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/instagram.svg" />][instagram]
+
 
 
 
